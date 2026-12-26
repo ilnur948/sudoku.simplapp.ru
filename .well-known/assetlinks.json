@@ -1,1 +1,8 @@
-[]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "ru.simplapp.sudoku",
+        "sha256_cert_fingerprints": ["48:22:0C:FE:F4:CD:5C:11:65:73:BA:99:C5:DF:34:D6:D6:07:E7:E5:FE:74:0A:E2:44:B3:97:B8:94:BE:47:D8"]
+      }
+    }]
